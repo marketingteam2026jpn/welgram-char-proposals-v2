@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ウェルグラム キャラクターデザイン 5パターン提案 v2</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif;background:#f8fafc;color:#1e293b;padding:24px 16px 80px}
+.page{max-width:1100px;margin:0 auto}
+h1{font-size:24px;font-weight:900;text-align:center;margin-bottom:4px}
+.subtitle{text-align:center;font-size:13px;color:#64748b;margin-bottom:40px}
+
+.pattern{margin-bottom:56px;border:2px solid #e2e8f0;border-radius:20px;overflow:hidden;background:#fff}
+.pattern-header{padding:24px 28px;border-bottom:1px solid #e2e8f0}
+.pattern-label{font-size:11px;font-weight:700;color:#0d9488;letter-spacing:1px;margin-bottom:4px}
+.pattern-name{font-size:22px;font-weight:900;margin-bottom:8px}
+.pattern-desc{font-size:14px;color:#64748b;line-height:1.7}
+.pattern-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.ptag{font-size:11px;font-weight:600;padding:3px 10px;border-radius:9999px;background:#f0fdfa;color:#0d9488}
+
+.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:0;padding:0}
+.sample{padding:24px;text-align:center;border-right:1px solid #e2e8f0;background:#fafcfe}
+.sample:last-child{border-right:none}
+.sample svg{width:100%;max-width:240px;height:auto;margin-bottom:8px}
+.sample-name{font-size:13px;font-weight:700}
+.sample-sub{font-size:11px;color:#94a3b8}
+
+.spec-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:12px 28px 20px;font-size:12px;color:#64748b;border-top:1px solid #f1f5f9}
+.spec-item{padding:8px 0}
+.spec-item strong{color:#1e293b;display:block;margin-bottom:2px}
+
+@media(max-width:700px){.samples{grid-template-columns:1fr}.sample{border-right:none;border-bottom:1px solid #e2e8f0}}
+</style>
+</head>
+<body>
+<div class="page">
+<h1>ウェルグラム12タイプ キャラクター提案 v2</h1>
+<p class="subtitle">5パターン比較（参考資料準拠） | 2026-04-02 | 各パターン3体サンプル</p>
+
+<!-- ===== PATTERN F: ファンタジー冒険者風 ===== -->
+<div class="pattern">
+<div class="pattern-header">
+  <div class="pattern-label">PATTERN F — ファンタジー冒険者風</div>
+  <div class="pattern-name">RPGギルド・メンバー</div>
+  <div class="pattern-desc">参考資料に最も近いスタイル。ローポリ的な面構成で立体感を表現し、RPG風の装備・衣装でタイプの個性を出す。ハンマー・盾・杖などのアイテムを各キャラが持ち、冒険パーティのような世界観。色はグループ別（暖色Self/寒色Social/アース系Nature）で統一。</div>
+  <div class="pattern-tags"><span class="ptag">ローポリ立体</span><span class="ptag">RPG装備</span><span class="ptag">参考資料直結</span><span class="ptag">ファンタジー</span></div>
+</div>
+<div class="samples">
+  <!-- Achiever -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="fA1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F5C542"/><stop offset="100%" stop-color="#D4A017"/></linearGradient></defs>
+      <!-- Body -->
+      <rect x="60" y="110" width="80" height="90" rx="8" fill="url(#fA1)"/>
+      <polygon points="60,110 100,100 140,110" fill="#E8B830"/>
+      <!-- Shoulders -->
+      <rect x="45" y="115" width="20" height="50" rx="6" fill="#D4A017"/>
+      <rect x="135" y="115" width="20" height="50" rx="6" fill="#D4A017"/>
+      <!-- Head -->
+      <circle cx="100" cy="70" r="38" fill="#FFE0BD"/>
+      <!-- Hair -->
+      <path d="M62,60 Q65,25 100,22 Q135,25 138,60 L138,50 Q135,18 100,15 Q65,18 62,50Z" fill="#8B6914"/>
+      <rect x="62" y="48" width="76" height="14" rx="4" fill="#8B6914"/>
+      <!-- Face -->
+      <circle cx="85" cy="68" r="4" fill="#3B3226"/>
+      <circle cx="115" cy="68" r="4" fill="#3B3226"/>
+      <path d="M88,82 Q100,92 112,82" stroke="#3B3226" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <!-- Sword -->
+      <rect x="148" y="100" width="7" height="60" rx="2" fill="#B8860B"/>
+      <rect x="143" y="96" width="17" height="8" rx="2" fill="#DAA520"/>
+      <polygon points="148,40 155,40 155,96 148,96" fill="#C0C0C0"/>
+      <polygon points="148,40 151.5,30 155,40" fill="#D8D8D8"/>
+      <!-- Belt -->
+      <rect x="60" y="165" width="80" height="10" rx="2" fill="#8B6914"/>
+      <circle cx="100" cy="170" r="5" fill="#DAA520"/>
+      <!-- Legs -->
+      <rect x="70" y="200" width="24" height="40" rx="6" fill="#C49000"/>
+      <rect x="106" y="200" width="24" height="40" rx="6" fill="#C49000"/>
+      <rect x="68" y="234" width="28" height="14" rx="5" fill="#8B6914"/>
+      <rect x="104" y="234" width="28" height="14" rx="5" fill="#8B6914"/>
+    </svg>
+    <div class="sample-name">冒険者（Achiever）</div>
+    <div class="sample-sub">外向×成長×自己 — 剣を携えた挑戦者</div>
+  </div>
+  <!-- Nurturer -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="fA2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#A8B8E0"/><stop offset="100%" stop-color="#7B96CC"/></linearGradient></defs>
+      <!-- Dress -->
+      <path d="M65,115 L55,210 L145,210 L135,115Z" fill="url(#fA2)"/>
+      <polygon points="65,115 100,105 135,115" fill="#8FA7D4"/>
+      <!-- Collar -->
+      <ellipse cx="100" cy="112" rx="22" ry="8" fill="#C8D6EE"/>
+      <!-- Sleeves -->
+      <path d="M55,118 L38,155 L55,160Z" fill="#7B96CC"/>
+      <path d="M145,118 L162,155 L145,160Z" fill="#7B96CC"/>
+      <!-- Head -->
+      <circle cx="100" cy="70" r="38" fill="#FFE0BD"/>
+      <!-- Hair -->
+      <path d="M58,68 Q60,22 100,18 Q140,22 142,68" fill="#6B4226"/>
+      <ellipse cx="62" cy="80" rx="10" ry="30" fill="#6B4226"/>
+      <ellipse cx="138" cy="80" rx="10" ry="30" fill="#6B4226"/>
+      <!-- Face -->
+      <ellipse cx="85" cy="68" rx="4" ry="3.5" fill="#3B3226"/>
+      <ellipse cx="115" cy="68" rx="4" ry="3.5" fill="#3B3226"/>
+      <path d="M90,82 Q100,90 110,82" stroke="#3B3226" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <!-- Watering can -->
+      <ellipse cx="158" cy="152" rx="14" ry="12" fill="#7EC8A0"/>
+      <rect x="152" y="138" width="4" height="16" rx="1" fill="#5BA67A"/>
+      <path d="M166,145 L178,138" stroke="#5BA67A" stroke-width="3" stroke-linecap="round"/>
+      <!-- Flower on hair -->
+      <circle cx="130" cy="42" r="7" fill="#FFB6C1"/>
+      <circle cx="130" cy="42" r="3" fill="#FFD700"/>
+      <!-- Legs -->
+      <rect x="75" y="210" width="20" height="32" rx="6" fill="#7B96CC"/>
+      <rect x="105" y="210" width="20" height="32" rx="6" fill="#7B96CC"/>
+      <rect x="73" y="236" width="24" height="12" rx="5" fill="#5D7EB5"/>
+      <rect x="103" y="236" width="24" height="12" rx="5" fill="#5D7EB5"/>
+    </svg>
+    <div class="sample-name">育む人（Nurturer）</div>
+    <div class="sample-sub">外向×安定×他者 — ジョウロを持つヒーラー</div>
+  </div>
+  <!-- Seeker -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="fA3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E8C86A"/><stop offset="100%" stop-color="#C4A24A"/></linearGradient></defs>
+      <!-- Robe -->
+      <path d="M60,115 L50,215 L150,215 L140,115Z" fill="url(#fA3)"/>
+      <polygon points="60,115 100,105 140,115" fill="#D4B058"/>
+      <!-- Hood shape -->
+      <path d="M62,55 Q65,15 100,10 Q135,15 138,55 L140,115 Q100,108 60,115Z" fill="#C4A24A" opacity="0.3"/>
+      <!-- Head -->
+      <circle cx="100" cy="68" r="36" fill="#FFE0BD"/>
+      <!-- Glasses -->
+      <circle cx="86" cy="66" r="10" fill="none" stroke="#8B6914" stroke-width="2.5"/>
+      <circle cx="114" cy="66" r="10" fill="none" stroke="#8B6914" stroke-width="2.5"/>
+      <line x1="96" y1="66" x2="104" y2="66" stroke="#8B6914" stroke-width="2"/>
+      <!-- Eyes behind glasses -->
+      <circle cx="86" cy="67" r="3" fill="#3B3226"/>
+      <circle cx="114" cy="67" r="3" fill="#3B3226"/>
+      <!-- Hair -->
+      <path d="M64,58 Q66,28 100,24 Q134,28 136,58" fill="#5C4033"/>
+      <!-- Mouth - thinking -->
+      <circle cx="100" cy="83" r="2.5" fill="#3B3226"/>
+      <!-- Magnifying glass -->
+      <circle cx="48" cy="145" r="18" fill="none" stroke="#8B6914" stroke-width="5"/>
+      <circle cx="48" cy="145" r="12" fill="#E8F4FD" opacity="0.6"/>
+      <rect x="60" y="158" width="6" height="28" rx="2" fill="#6B4226" transform="rotate(35,63,172)"/>
+      <!-- Belt -->
+      <rect x="55" y="170" width="90" height="8" rx="2" fill="#8B6914"/>
+      <!-- Legs -->
+      <rect x="72" y="215" width="22" height="30" rx="6" fill="#B89840"/>
+      <rect x="106" y="215" width="22" height="30" rx="6" fill="#B89840"/>
+      <rect x="70" y="240" width="26" height="12" rx="5" fill="#8B6914"/>
+      <rect x="104" y="240" width="26" height="12" rx="5" fill="#8B6914"/>
+    </svg>
+    <div class="sample-name">探求者（Seeker）</div>
+    <div class="sample-sub">内向×成長×自己 — 虫眼鏡を持つ賢者</div>
+  </div>
+</div>
+<div class="spec-row">
+  <div class="spec-item"><strong>頭身</strong>2.5〜3頭身</div>
+  <div class="spec-item"><strong>色分け</strong>暖色Self / 寒色Social / アースNature</div>
+  <div class="spec-item"><strong>アイテム</strong>剣・ジョウロ・虫眼鏡等の象徴アイテム</div>
+  <div class="spec-item"><strong>参考準拠度</strong>★★★★★ 最も近い</div>
+</div>
+</div>
+
+<!-- ===== PATTERN G: 絵本・ストーリーブック風 ===== -->
+<div class="pattern">
+<div class="pattern-header">
+  <div class="pattern-label">PATTERN G — 絵本・ストーリーブック風</div>
+  <div class="pattern-name">おとぎ話の住人たち</div>
+  <div class="pattern-desc">参考資料のローポリ立体感を維持しつつ、よりソフトで絵本的なテイストに。角を丸め、影をグラデーションで柔らかく。衣装はファンタジーだが戦闘感を抑え、「旅人・職人・語り部」など生活に根ざした役割に。ウェルビーイングの温かみを強調。</div>
+  <div class="pattern-tags"><span class="ptag">ソフトローポリ</span><span class="ptag">絵本的</span><span class="ptag">温かみ重視</span><span class="ptag">生活系ファンタジー</span></div>
+</div>
+<div class="samples">
+  <!-- Pioneer -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="gB1" x1="0" y1="0" x2="0.5" y2="1"><stop offset="0%" stop-color="#7BD48E"/><stop offset="100%" stop-color="#4AA862"/></linearGradient>
+        <radialGradient id="gB1s"><stop offset="0%" stop-color="#FFE8C8"/><stop offset="100%" stop-color="#FFD5A8"/></radialGradient>
+      </defs>
+      <!-- Body - tunic -->
+      <path d="M62,118 Q60,165 58,210 L142,210 Q140,165 138,118Z" fill="url(#gB1)"/>
+      <!-- Scarf -->
+      <path d="M72,110 Q100,120 128,110 Q125,130 100,128 Q75,130 72,110Z" fill="#F4A942"/>
+      <path d="M125,115 L130,165 L120,165Z" fill="#E89830" opacity="0.8"/>
+      <!-- Head -->
+      <circle cx="100" cy="70" r="38" fill="url(#gB1s)"/>
+      <!-- Hair -->
+      <path d="M62,62 Q65,24 100,20 Q135,24 138,62" fill="#7B5B3A"/>
+      <ellipse cx="100" cy="30" rx="30" ry="12" fill="#7B5B3A"/>
+      <!-- Hat brim -->
+      <ellipse cx="100" cy="28" rx="42" ry="10" fill="#5B8C4A"/>
+      <ellipse cx="100" cy="22" rx="28" ry="16" fill="#4AA862"/>
+      <!-- Face -->
+      <circle cx="86" cy="68" r="4.5" fill="#4A3728"/>
+      <circle cx="114" cy="68" r="4.5" fill="#4A3728"/>
+      <circle cx="87" cy="67" r="1.5" fill="#fff"/>
+      <circle cx="115" cy="67" r="1.5" fill="#fff"/>
+      <path d="M88,83 Q100,93 112,83" stroke="#4A3728" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <!-- Compass in hand -->
+      <circle cx="155" cy="155" r="14" fill="#E8D5B0" stroke="#8B7355" stroke-width="2"/>
+      <circle cx="155" cy="155" r="9" fill="#F5EED8"/>
+      <polygon points="155,147 153,155 155,150 157,155" fill="#C0392B"/>
+      <polygon points="155,163 153,155 155,160 157,155" fill="#ccc"/>
+      <!-- Legs -->
+      <rect x="72" y="210" width="22" height="34" rx="8" fill="#3D8B50"/>
+      <rect x="106" y="210" width="22" height="34" rx="8" fill="#3D8B50"/>
+      <ellipse cx="83" cy="244" rx="14" ry="7" fill="#2D6B3A"/>
+      <ellipse cx="117" cy="244" rx="14" ry="7" fill="#2D6B3A"/>
+    </svg>
+    <div class="sample-name">パイオニア（Pioneer）</div>
+    <div class="sample-sub">外向×成長×自然 — コンパスを持つ旅人</div>
+  </div>
+  <!-- Harmonizer -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="gB2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#C8B8E8"/><stop offset="100%" stop-color="#9B86C8"/></linearGradient>
+      </defs>
+      <!-- Layered robe -->
+      <path d="M58,118 L48,215 L152,215 L142,118Z" fill="url(#gB2)"/>
+      <path d="M65,118 L58,190 L142,190 L135,118Z" fill="#B8A8D8" opacity="0.6"/>
+      <!-- Head -->
+      <circle cx="100" cy="68" r="38" fill="#FFE0BD"/>
+      <!-- Hair -->
+      <path d="M60,62 Q62,22 100,18 Q138,22 140,62" fill="#7B6888"/>
+      <ellipse cx="66" cy="78" rx="12" ry="28" fill="#7B6888"/>
+      <ellipse cx="134" cy="78" rx="12" ry="28" fill="#7B6888"/>
+      <!-- Face - gentle tilt -->
+      <ellipse cx="86" cy="68" rx="4" ry="3.5" fill="#4A3728"/>
+      <ellipse cx="114" cy="68" rx="4" ry="3.5" fill="#4A3728"/>
+      <path d="M90,83 Q100,89 110,83" stroke="#4A3728" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <!-- Balance scale -->
+      <rect x="90" y="140" width="4" height="45" rx="1" fill="#B8962E"/>
+      <rect x="80" y="138" width="24" height="5" rx="2" fill="#D4A82E"/>
+      <!-- Left pan -->
+      <path d="M72,143 L68,160 L80,160Z" fill="#DAB84E" stroke="#B8962E" stroke-width="1"/>
+      <line x1="80" y1="143" x2="74" y2="155" stroke="#B8962E" stroke-width="1.5"/>
+      <!-- Right pan -->
+      <path d="M112,143 L108,160 L120,160Z" fill="#DAB84E" stroke="#B8962E" stroke-width="1"/>
+      <line x1="104" y1="143" x2="114" y2="155" stroke="#B8962E" stroke-width="1.5"/>
+      <!-- Legs -->
+      <rect x="75" y="215" width="20" height="30" rx="7" fill="#8A78B0"/>
+      <rect x="105" y="215" width="20" height="30" rx="7" fill="#8A78B0"/>
+      <ellipse cx="85" cy="245" rx="13" ry="6" fill="#6B5A90"/>
+      <ellipse cx="115" cy="245" rx="13" ry="6" fill="#6B5A90"/>
+    </svg>
+    <div class="sample-name">調和者（Harmonizer）</div>
+    <div class="sample-sub">内向×安定×他者 — 天秤を持つ語り部</div>
+  </div>
+  <!-- Bloomer -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="gB3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B8E0C8"/><stop offset="100%" stop-color="#7EC0A0"/></linearGradient>
+      </defs>
+      <!-- Dress - leaf-like -->
+      <path d="M60,118 Q55,170 52,218 Q100,225 148,218 Q145,170 140,118Z" fill="url(#gB3)"/>
+      <!-- Leaf cape detail -->
+      <path d="M60,118 Q45,145 50,175 L65,155Z" fill="#6AAF88" opacity="0.5"/>
+      <path d="M140,118 Q155,145 150,175 L135,155Z" fill="#6AAF88" opacity="0.5"/>
+      <!-- Head -->
+      <circle cx="100" cy="68" r="38" fill="#FFE0BD"/>
+      <!-- Hair with leaves -->
+      <path d="M58,62 Q62,20 100,16 Q138,20 142,62" fill="#5A8B5A"/>
+      <ellipse cx="62" cy="75" rx="10" ry="25" fill="#5A8B5A"/>
+      <ellipse cx="138" cy="75" rx="10" ry="25" fill="#5A8B5A"/>
+      <!-- Leaf ornaments in hair -->
+      <ellipse cx="72" cy="38" rx="8" ry="5" fill="#7EC0A0" transform="rotate(-20,72,38)"/>
+      <ellipse cx="128" cy="38" rx="8" ry="5" fill="#7EC0A0" transform="rotate(20,128,38)"/>
+      <!-- Face -->
+      <circle cx="86" cy="68" r="4" fill="#4A3728"/>
+      <circle cx="114" cy="68" r="4" fill="#4A3728"/>
+      <path d="M90,82 Q100,88 110,82" stroke="#4A3728" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <!-- Flower bud in hands -->
+      <ellipse cx="100" cy="158" rx="12" ry="16" fill="#A8D5BA"/>
+      <path d="M92,152 Q100,138 108,152" fill="#7EC0A0"/>
+      <path d="M88,156 Q100,142 112,156" fill="#6AAF88" opacity="0.7"/>
+      <circle cx="100" cy="145" r="5" fill="#FFB6C1"/>
+      <circle cx="96" cy="148" r="4" fill="#FFC0CB" opacity="0.7"/>
+      <circle cx="104" cy="148" r="4" fill="#FFC0CB" opacity="0.7"/>
+      <!-- Legs -->
+      <rect x="75" y="218" width="20" height="28" rx="7" fill="#5A9B78"/>
+      <rect x="105" y="218" width="20" height="28" rx="7" fill="#5A9B78"/>
+      <ellipse cx="85" cy="246" rx="13" ry="6" fill="#4A8568"/>
+      <ellipse cx="115" cy="246" rx="13" ry="6" fill="#4A8568"/>
+    </svg>
+    <div class="sample-name">花開く人（Bloom-er）</div>
+    <div class="sample-sub">内向×安定×自然 — つぼみを抱く花守り</div>
+  </div>
+</div>
+<div class="spec-row">
+  <div class="spec-item"><strong>頭身</strong>2.5〜3頭身</div>
+  <div class="spec-item"><strong>トーン</strong>参考資料のローポリ感＋絵本的やわらかさ</div>
+  <div class="spec-item"><strong>衣装</strong>旅人・語り部・花守りなど生活系ファンタジー</div>
+  <div class="spec-item"><strong>参考準拠度</strong>★★★★☆ かなり近い</div>
+</div>
+</div>
+
+<!-- ===== PATTERN H: ミニチュア・ドール風 ===== -->
+<div class="pattern">
+<div class="pattern-header">
+  <div class="pattern-label">PATTERN H — ミニチュア・ドール風</div>
+  <div class="pattern-name">ウェルビーイング・タウンの住人</div>
+  <div class="pattern-desc">参考資料のローポリ3D感をベースに、街の住人・職人をモチーフにしたキャラクター。パン屋・薬草師・建築家など「暮らしの中の役割」でタイプを表現。戦闘要素を完全に排除し、ウェルビーイングの日常感を強調。</div>
+  <div class="pattern-tags"><span class="ptag">ローポリ3D</span><span class="ptag">街の住人</span><span class="ptag">日常系</span><span class="ptag">職人モチーフ</span></div>
+</div>
+<div class="samples">
+  <!-- Builder -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="hC1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F4A070"/><stop offset="100%" stop-color="#D07848"/></linearGradient></defs>
+      <!-- Apron body -->
+      <rect x="60" y="112" width="80" height="95" rx="6" fill="url(#hC1)"/>
+      <!-- Apron -->
+      <rect x="68" y="130" width="64" height="70" rx="4" fill="#F5E6D0"/>
+      <rect x="68" y="130" width="64" height="8" rx="2" fill="#E8D5B8"/>
+      <!-- Head -->
+      <circle cx="100" cy="68" r="38" fill="#FFE0BD"/>
+      <!-- Hair -->
+      <path d="M62,58 Q66,26 100,22 Q134,26 138,58" fill="#A0522D"/>
+      <!-- Face -->
+      <circle cx="86" cy="68" r="4" fill="#4A3728"/>
+      <circle cx="114" cy="68" r="4" fill="#4A3728"/>
+      <path d="M92,82 Q100,88 108,82" stroke="#4A3728" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <!-- Blocks in hand -->
+      <rect x="142" y="140" width="18" height="18" rx="2" fill="#E8A060"/>
+      <rect x="142" y="122" width="18" height="18" rx="2" fill="#F0C080"/>
+      <rect x="148" y="106" width="18" height="16" rx="2" fill="#F5D8A0"/>
+      <!-- Sleeves -->
+      <rect x="44" y="118" width="22" height="40" rx="8" fill="#D07848"/>
+      <rect x="134" y="118" width="22" height="40" rx="8" fill="#D07848"/>
+      <!-- Legs -->
+      <rect x="70" y="207" width="24" height="36" rx="8" fill="#B06838"/>
+      <rect x="106" y="207" width="24" height="36" rx="8" fill="#B06838"/>
+      <rect x="68" y="238" width="28" height="12" rx="5" fill="#8B5028"/>
+      <rect x="104" y="238" width="28" height="12" rx="5" fill="#8B5028"/>
+    </svg>
+    <div class="sample-name">ビルダー（Builder）</div>
+    <div class="sample-sub">外向×安定×自己 — 積み木を持つ建築家</div>
+  </div>
+  <!-- Connector -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="hC2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6EC8E8"/><stop offset="100%" stop-color="#4AA8CC"/></linearGradient></defs>
+      <!-- Body -->
+      <rect x="60" y="112" width="80" height="95" rx="8" fill="url(#hC2)"/>
+      <!-- Ribbon/scarf -->
+      <path d="M75,108 Q100,118 125,108 L120,125 Q100,120 80,125Z" fill="#88D8F0"/>
+      <path d="M108,115 L115,155 L105,150Z" fill="#60B8D8" opacity="0.6"/>
+      <!-- Head -->
+      <circle cx="100" cy="68" r="38" fill="#FFE0BD"/>
+      <!-- Hair -->
+      <path d="M60,60 Q64,22 100,18 Q136,22 140,60" fill="#FFB74D"/>
+      <ellipse cx="62" cy="72" rx="8" ry="20" fill="#FFB74D"/>
+      <ellipse cx="138" cy="72" rx="8" ry="20" fill="#FFB74D"/>
+      <!-- Face - cheerful -->
+      <circle cx="86" cy="65" r="4.5" fill="#4A3728"/>
+      <circle cx="114" cy="65" r="4.5" fill="#4A3728"/>
+      <circle cx="87.5" cy="63.5" r="1.5" fill="#fff"/>
+      <circle cx="115.5" cy="63.5" r="1.5" fill="#fff"/>
+      <path d="M85,82 Q100,95 115,82" stroke="#4A3728" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <!-- String phone -->
+      <circle cx="45" cy="148" r="10" fill="#F0D868"/>
+      <circle cx="45" cy="148" r="6" fill="#E8C848"/>
+      <line x1="55" y1="148" x2="155" y2="130" stroke="#C8A838" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <circle cx="158" cy="128" r="8" fill="#F0D868"/>
+      <circle cx="158" cy="128" r="5" fill="#E8C848"/>
+      <!-- Wave hand -->
+      <path d="M140,130 Q155,118 162,128" fill="#FFE0BD"/>
+      <!-- Legs -->
+      <rect x="72" y="207" width="22" height="36" rx="8" fill="#3A98B8"/>
+      <rect x="106" y="207" width="22" height="36" rx="8" fill="#3A98B8"/>
+      <ellipse cx="83" cy="243" rx="14" ry="6" fill="#2D7890"/>
+      <ellipse cx="117" cy="243" rx="14" ry="6" fill="#2D7890"/>
+    </svg>
+    <div class="sample-name">つながる人（Connector）</div>
+    <div class="sample-sub">外向×成長×他者 — 糸電話を持つ広報係</div>
+  </div>
+  <!-- Grounded -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="hC3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#98B87A"/><stop offset="100%" stop-color="#6A8B55"/></linearGradient></defs>
+      <!-- Body -->
+      <rect x="58" y="112" width="84" height="95" rx="8" fill="url(#hC3)"/>
+      <!-- Collar detail - linen feel -->
+      <path d="M68,112 Q100,120 132,112 L130,125 Q100,122 70,125Z" fill="#A8C890"/>
+      <!-- Head -->
+      <circle cx="100" cy="68" r="38" fill="#FFE0BD"/>
+      <!-- Hair -->
+      <path d="M62,60 Q65,26 100,22 Q135,26 138,60" fill="#6B5B4A"/>
+      <!-- Face -->
+      <circle cx="86" cy="68" r="4" fill="#4A3728"/>
+      <circle cx="114" cy="68" r="4" fill="#4A3728"/>
+      <path d="M92,82 Q100,87 108,82" stroke="#4A3728" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <!-- Seedling pot -->
+      <path d="M42,152 L36,180 L58,180Z" fill="#B07850"/>
+      <rect x="33" y="148" width="28" height="8" rx="3" fill="#C88860"/>
+      <!-- Seedling -->
+      <line x1="47" y1="148" x2="47" y2="130" stroke="#5A8B4A" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="40" cy="132" rx="8" ry="5" fill="#6AAF60" transform="rotate(-25,40,132)"/>
+      <ellipse cx="54" cy="128" rx="8" ry="5" fill="#7EC070" transform="rotate(15,54,128)"/>
+      <!-- Barefoot detail -->
+      <rect x="72" y="207" width="22" height="36" rx="8" fill="#5A7848"/>
+      <rect x="106" y="207" width="22" height="36" rx="8" fill="#5A7848"/>
+      <!-- Bare feet -->
+      <ellipse cx="83" cy="245" rx="12" ry="6" fill="#FFD5B0"/>
+      <ellipse cx="117" cy="245" rx="12" ry="6" fill="#FFD5B0"/>
+    </svg>
+    <div class="sample-name">大地の人（Grounded）</div>
+    <div class="sample-sub">外向×安定×自然 — 苗木を持つ裸足の農園主</div>
+  </div>
+</div>
+<div class="spec-row">
+  <div class="spec-item"><strong>頭身</strong>2.5〜3頭身</div>
+  <div class="spec-item"><strong>トーン</strong>ローポリ3D＋日常的な温かさ</div>
+  <div class="spec-item"><strong>衣装</strong>エプロン・リネン服など暮らし系</div>
+  <div class="spec-item"><strong>参考準拠度</strong>★★★★☆ 立体感は近い</div>
+</div>
+</div>
+
+<!-- ===== PATTERN I: 星座・天体モチーフ ===== -->
+<div class="pattern">
+<div class="pattern-header">
+  <div class="pattern-label">PATTERN I — 星座・天体モチーフ</div>
+  <div class="pattern-name">ウェルビーイング星座の守護者</div>
+  <div class="pattern-desc">参考資料のローポリ立体感をベースに、星座・天体のモチーフを融合。各タイプが「星のエネルギー」を纏い、夜空の色彩をアクセントに使用。衣装にキラキラ要素（星・月・結晶）を散りばめ、診断の「特別感」を演出。</div>
+  <div class="pattern-tags"><span class="ptag">ローポリ×星座</span><span class="ptag">天体モチーフ</span><span class="ptag">輝き・特別感</span><span class="ptag">キラキラ要素</span></div>
+</div>
+<div class="samples">
+  <!-- Achiever - Solar -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="iD1" x1="0" y1="0" x2="0.5" y2="1"><stop offset="0%" stop-color="#FFD86E"/><stop offset="100%" stop-color="#E8A830"/></linearGradient>
+        <radialGradient id="iD1g"><stop offset="0%" stop-color="#FFF8E0" stop-opacity="0.8"/><stop offset="100%" stop-color="#FFD86E" stop-opacity="0"/></radialGradient>
+      </defs>
+      <!-- Aura glow -->
+      <circle cx="100" cy="130" r="85" fill="url(#iD1g)"/>
+      <!-- Cape -->
+      <path d="M55,115 L40,210 Q100,220 160,210 L145,115Z" fill="#E8A830" opacity="0.4"/>
+      <!-- Body -->
+      <rect x="62" y="112" width="76" height="90" rx="8" fill="url(#iD1)"/>
+      <!-- Star emblem on chest -->
+      <polygon points="100,128 103,136 112,136 105,142 108,150 100,145 92,150 95,142 88,136 97,136" fill="#FFF0B0"/>
+      <!-- Head -->
+      <circle cx="100" cy="68" r="37" fill="#FFE0BD"/>
+      <!-- Crown/tiara -->
+      <polygon points="72,42 78,28 86,40 94,22 100,38 106,22 114,40 122,28 128,42" fill="#FFD86E"/>
+      <polygon points="94,22 100,12 106,22" fill="#FFF0B0"/>
+      <!-- Hair -->
+      <path d="M63,58 Q66,30 100,26 Q134,30 137,58" fill="#C8860E"/>
+      <!-- Face -->
+      <circle cx="86" cy="68" r="4" fill="#5A4020"/>
+      <circle cx="114" cy="68" r="4" fill="#5A4020"/>
+      <path d="M88,82 Q100,92 112,82" stroke="#5A4020" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <!-- Stars scattered -->
+      <polygon points="45,100 47,106 53,106 48,110 50,116 45,112 40,116 42,110 37,106 43,106" fill="#FFE86E" opacity="0.7"/>
+      <polygon points="155,90 156.5,94 161,94 157.5,97 159,101 155,98.5 151,101 152.5,97 149,94 153.5,94" fill="#FFE86E" opacity="0.6"/>
+      <!-- Legs -->
+      <rect x="72" y="202" width="22" height="38" rx="8" fill="#D09020"/>
+      <rect x="106" y="202" width="22" height="38" rx="8" fill="#D09020"/>
+      <rect x="70" y="234" width="26" height="12" rx="5" fill="#B07818"/>
+      <rect x="104" y="234" width="26" height="12" rx="5" fill="#B07818"/>
+    </svg>
+    <div class="sample-name">冒険者（Achiever）</div>
+    <div class="sample-sub">太陽の守護者 — 星の冠を戴く挑戦者</div>
+  </div>
+  <!-- Innovator - Moon -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="iD2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8898D0"/><stop offset="100%" stop-color="#5A6AB0"/></linearGradient>
+        <radialGradient id="iD2g"><stop offset="0%" stop-color="#C8D8FF" stop-opacity="0.5"/><stop offset="100%" stop-color="#8898D0" stop-opacity="0"/></radialGradient>
+      </defs>
+      <!-- Moon glow -->
+      <circle cx="100" cy="130" r="80" fill="url(#iD2g)"/>
+      <!-- Robe -->
+      <path d="M58,115 L48,215 L152,215 L142,115Z" fill="url(#iD2)"/>
+      <!-- Star patterns on robe -->
+      <circle cx="80" cy="160" r="2" fill="#C8D8FF" opacity="0.6"/>
+      <circle cx="120" cy="175" r="1.5" fill="#C8D8FF" opacity="0.5"/>
+      <circle cx="95" cy="190" r="2" fill="#C8D8FF" opacity="0.4"/>
+      <!-- Head -->
+      <circle cx="100" cy="68" r="37" fill="#FFE0BD"/>
+      <!-- Hair -->
+      <path d="M60,60 Q64,22 100,18 Q136,22 140,60" fill="#3A4A6A"/>
+      <!-- Turtle neck -->
+      <rect x="78" y="98" width="44" height="20" rx="8" fill="#6878B0"/>
+      <!-- Face -->
+      <circle cx="86" cy="68" r="3.5" fill="#3A3050"/>
+      <circle cx="114" cy="68" r="3.5" fill="#3A3050"/>
+      <circle cx="87" cy="67" r="1" fill="#C8D8FF"/>
+      <circle cx="115" cy="67" r="1" fill="#C8D8FF"/>
+      <path d="M94,82 Q100,86 106,82" stroke="#3A3050" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <!-- Light bulb with moon glow -->
+      <ellipse cx="150" cy="135" rx="12" ry="16" fill="#FFF8D8"/>
+      <ellipse cx="150" cy="135" rx="8" ry="12" fill="#FFEE90"/>
+      <rect x="146" y="148" width="8" height="6" rx="2" fill="#C8C8C8"/>
+      <!-- Moon crescent -->
+      <path d="M40,50 Q55,40 45,25 Q60,35 50,55Z" fill="#FFF0B0" opacity="0.6"/>
+      <!-- Legs -->
+      <rect x="74" y="215" width="20" height="30" rx="7" fill="#4A5A90"/>
+      <rect x="106" y="215" width="20" height="30" rx="7" fill="#4A5A90"/>
+      <rect x="72" y="240" width="24" height="10" rx="4" fill="#3A4A78"/>
+      <rect x="104" y="240" width="24" height="10" rx="4" fill="#3A4A78"/>
+    </svg>
+    <div class="sample-name">イノベーター（Innovator）</div>
+    <div class="sample-sub">月の守護者 — 閃きのランプを灯す人</div>
+  </div>
+  <!-- Flow-er - Water/Stream -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="iD3" x1="0" y1="0" x2="0.5" y2="1"><stop offset="0%" stop-color="#68C8B8"/><stop offset="100%" stop-color="#3AA898"/></linearGradient>
+        <radialGradient id="iD3g"><stop offset="0%" stop-color="#B0F0E8" stop-opacity="0.5"/><stop offset="100%" stop-color="#68C8B8" stop-opacity="0"/></radialGradient>
+      </defs>
+      <!-- Water glow -->
+      <circle cx="100" cy="135" r="78" fill="url(#iD3g)"/>
+      <!-- Flowing garment -->
+      <path d="M60,115 Q55,165 48,220 Q80,228 100,225 Q120,228 152,220 Q145,165 140,115Z" fill="url(#iD3)"/>
+      <!-- Wave patterns -->
+      <path d="M60,170 Q80,160 100,170 Q120,180 140,170" stroke="#A0E8D8" stroke-width="2" fill="none" opacity="0.5"/>
+      <path d="M58,190 Q78,180 98,190 Q118,200 138,190" stroke="#A0E8D8" stroke-width="2" fill="none" opacity="0.4"/>
+      <!-- Head -->
+      <circle cx="100" cy="68" r="37" fill="#FFE0BD"/>
+      <!-- Hair - flowing -->
+      <path d="M58,60 Q62,20 100,16 Q138,20 142,60" fill="#2A7068"/>
+      <path d="M56,60 Q50,95 55,120" stroke="#2A7068" stroke-width="14" stroke-linecap="round" fill="none"/>
+      <path d="M144,60 Q150,95 145,120" stroke="#2A7068" stroke-width="14" stroke-linecap="round" fill="none"/>
+      <!-- Face - serene, eyes partly closed -->
+      <path d="M80,66 Q86,62 92,66" stroke="#3A5048" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M108,66 Q114,62 120,66" stroke="#3A5048" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M92,82 Q100,87 108,82" stroke="#3A5048" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <!-- Leaf boat in palm -->
+      <path d="M140,148 Q150,138 165,142 Q155,150 140,148Z" fill="#5AB898"/>
+      <line x1="150" y1="140" x2="153" y2="148" stroke="#3A8878" stroke-width="1"/>
+      <!-- Star sparkles -->
+      <circle cx="52" cy="92" r="2" fill="#B0F0E8"/>
+      <circle cx="148" cy="88" r="1.5" fill="#B0F0E8"/>
+      <circle cx="42" cy="180" r="2" fill="#B0F0E8" opacity="0.6"/>
+      <!-- Legs (hidden in flow) -->
+      <rect x="76" y="220" width="18" height="24" rx="7" fill="#2A8878"/>
+      <rect x="106" y="220" width="18" height="24" rx="7" fill="#2A8878"/>
+    </svg>
+    <div class="sample-name">流れる人（Flow-er）</div>
+    <div class="sample-sub">水の守護者 — 葉舟を送り出す瞑想者</div>
+  </div>
+</div>
+<div class="spec-row">
+  <div class="spec-item"><strong>頭身</strong>2.5〜3頭身</div>
+  <div class="spec-item"><strong>トーン</strong>ローポリ×星座・天体の輝き</div>
+  <div class="spec-item"><strong>衣装</strong>星・月・結晶を纏うローブ</div>
+  <div class="spec-item"><strong>参考準拠度</strong>★★★☆☆ 世界観は独自寄り</div>
+</div>
+</div>
+
+<!-- ===== PATTERN J: 和モダン・民話風 ===== -->
+<div class="pattern">
+<div class="pattern-header">
+  <div class="pattern-label">PATTERN J — 和モダン・民話風</div>
+  <div class="pattern-name">幸せの里の十二人</div>
+  <div class="pattern-desc">参考資料のローポリ立体感を維持しつつ、和テイストのモチーフを融合。着物・半纏・作務衣などの衣装に、提灯・巻物・茶碗などの和のアイテム。日本発のウェルビーイング診断としての独自性を最大化。</div>
+  <div class="pattern-tags"><span class="ptag">ローポリ×和</span><span class="ptag">着物・半纏</span><span class="ptag">日本独自</span><span class="ptag">民話の温かさ</span></div>
+</div>
+<div class="samples">
+  <!-- Achiever - Samurai Scout -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="jE1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E8A840"/><stop offset="100%" stop-color="#C88820"/></linearGradient></defs>
+      <!-- Kimono/hakama -->
+      <path d="M60,112 L55,215 L145,215 L140,112Z" fill="url(#jE1)"/>
+      <!-- Obi belt -->
+      <rect x="58" y="155" width="84" height="14" rx="3" fill="#8B5A1B"/>
+      <circle cx="100" cy="162" r="6" fill="#DAA520"/>
+      <!-- Kimono overlap -->
+      <path d="M68,112 L100,165 L132,112" fill="none" stroke="#C88820" stroke-width="2"/>
+      <!-- Head -->
+      <circle cx="100" cy="68" r="37" fill="#FFE0BD"/>
+      <!-- Headband (hachimaki) -->
+      <rect x="62" y="50" width="76" height="8" rx="3" fill="#C0392B"/>
+      <path d="M138,52 L152,45 L148,58" fill="#C0392B"/>
+      <!-- Hair -->
+      <path d="M63,54 Q66,28 100,24 Q134,28 137,54" fill="#3A2A1A"/>
+      <!-- Face - determined -->
+      <circle cx="86" cy="68" r="4" fill="#3A2A1A"/>
+      <circle cx="114" cy="68" r="4" fill="#3A2A1A"/>
+      <path d="M82,58 L90,60" stroke="#3A2A1A" stroke-width="2" stroke-linecap="round"/>
+      <path d="M110,60 L118,58" stroke="#3A2A1A" stroke-width="2" stroke-linecap="round"/>
+      <path d="M90,82 Q100,89 110,82" stroke="#3A2A1A" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <!-- Banner/nobori -->
+      <rect x="148" y="60" width="4" height="150" rx="1" fill="#8B5A1B"/>
+      <rect x="148" y="60" width="30" height="40" rx="2" fill="#E8A840"/>
+      <text x="158" y="85" font-size="14" fill="#8B5A1B" font-weight="bold" text-anchor="middle">挑</text>
+      <!-- Legs -->
+      <rect x="72" y="215" width="22" height="30" rx="7" fill="#A87818"/>
+      <rect x="106" y="215" width="22" height="30" rx="7" fill="#A87818"/>
+      <rect x="70" y="240" width="26" height="10" rx="4" fill="#886010"/>
+      <rect x="104" y="240" width="26" height="10" rx="4" fill="#886010"/>
+    </svg>
+    <div class="sample-name">冒険者（Achiever）</div>
+    <div class="sample-sub">鉢巻の旗持ち — 「挑」の旗を掲げる</div>
+  </div>
+  <!-- Reflector - Tea master -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="jE2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F0C0B0"/><stop offset="100%" stop-color="#D8A090"/></linearGradient></defs>
+      <!-- Samue (work wear) -->
+      <path d="M58,115 L52,215 L148,215 L142,115Z" fill="url(#jE2)"/>
+      <!-- Inner layer -->
+      <path d="M72,115 L100,145 L128,115" fill="#E8B0A0" stroke="#D09888" stroke-width="1"/>
+      <!-- Head -->
+      <circle cx="100" cy="68" r="37" fill="#FFE0BD"/>
+      <!-- Hair - pulled back -->
+      <path d="M62,58 Q65,25 100,20 Q135,25 138,58" fill="#4A3A2A"/>
+      <circle cx="118" cy="35" r="10" fill="#4A3A2A"/>
+      <!-- Face - serene -->
+      <path d="M80,66 Q86,63 92,66" stroke="#4A3A2A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M108,66 Q114,63 120,66" stroke="#4A3A2A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M94,82 Q100,86 106,82" stroke="#4A3A2A" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <!-- Tea bowl -->
+      <path d="M38,155 Q35,170 42,175 L62,175 Q68,170 65,155Z" fill="#6B8B5A"/>
+      <ellipse cx="51" cy="155" rx="14" ry="5" fill="#8BAB7A"/>
+      <!-- Steam -->
+      <path d="M45,148 Q42,138 48,132" stroke="#C8C8C8" stroke-width="1.5" fill="none" opacity="0.5"/>
+      <path d="M55,145 Q52,135 58,128" stroke="#C8C8C8" stroke-width="1.5" fill="none" opacity="0.4"/>
+      <!-- Legs (sitting style hint) -->
+      <rect x="72" y="215" width="22" height="28" rx="7" fill="#C08878"/>
+      <rect x="106" y="215" width="22" height="28" rx="7" fill="#C08878"/>
+      <rect x="68" y="238" width="28" height="10" rx="4" fill="#B07868"/>
+      <rect x="102" y="238" width="28" height="10" rx="4" fill="#B07868"/>
+    </svg>
+    <div class="sample-name">思索者（Reflector）</div>
+    <div class="sample-sub">茶人 — 一服の茶で内省する</div>
+  </div>
+  <!-- Grounded - Farmer -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="jE3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#90B070"/><stop offset="100%" stop-color="#688850"/></linearGradient></defs>
+      <!-- Hanten coat -->
+      <path d="M55,112 L48,215 L152,215 L145,112Z" fill="url(#jE3)"/>
+      <!-- Pattern on hanten -->
+      <rect x="65" y="135" width="70" height="3" rx="1" fill="#A0C080" opacity="0.5"/>
+      <rect x="65" y="155" width="70" height="3" rx="1" fill="#A0C080" opacity="0.5"/>
+      <!-- Head -->
+      <circle cx="100" cy="68" r="37" fill="#FFE0BD"/>
+      <!-- Straw hat (sugegasa) -->
+      <ellipse cx="100" cy="38" rx="48" ry="14" fill="#D4B878"/>
+      <ellipse cx="100" cy="32" rx="30" ry="18" fill="#C8A860"/>
+      <!-- Hair -->
+      <path d="M65,58 Q68,38 100,35 Q132,38 135,58" fill="#5A4A30"/>
+      <!-- Face - calm smile -->
+      <circle cx="86" cy="68" r="3.5" fill="#4A3A2A"/>
+      <circle cx="114" cy="68" r="3.5" fill="#4A3A2A"/>
+      <path d="M90,82 Q100,88 110,82" stroke="#4A3A2A" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <!-- Bamboo rake -->
+      <rect x="150" y="80" width="5" height="130" rx="2" fill="#B89860"/>
+      <line x1="140" y1="85" x2="155" y2="80" stroke="#B89860" stroke-width="3" stroke-linecap="round"/>
+      <line x1="140" y1="92" x2="155" y2="87" stroke="#B89860" stroke-width="2" stroke-linecap="round"/>
+      <line x1="142" y1="99" x2="155" y2="94" stroke="#B89860" stroke-width="2" stroke-linecap="round"/>
+      <!-- Legs -->
+      <rect x="72" y="215" width="22" height="30" rx="7" fill="#507838"/>
+      <rect x="106" y="215" width="22" height="30" rx="7" fill="#507838"/>
+      <rect x="70" y="240" width="26" height="10" rx="4" fill="#406828"/>
+      <rect x="104" y="240" width="26" height="10" rx="4" fill="#406828"/>
+    </svg>
+    <div class="sample-name">大地の人（Grounded）</div>
+    <div class="sample-sub">菅笠の農人 — 熊手を携えて大地に立つ</div>
+  </div>
+</div>
+<div class="spec-row">
+  <div class="spec-item"><strong>頭身</strong>2.5〜3頭身</div>
+  <div class="spec-item"><strong>トーン</strong>ローポリ×和モダン</div>
+  <div class="spec-item"><strong>衣装</strong>着物・半纏・作務衣・菅笠</div>
+  <div class="spec-item"><strong>参考準拠度</strong>★★★☆☆ 形状は近い、世界観は和に独自化</div>
+</div>
+</div>
+
+<!-- ===== PATTERN K: ナチュラル・エコ風 ===== -->
+<div class="pattern">
+<div class="pattern-header">
+  <div class="pattern-label">PATTERN K — ナチュラル・エコ風</div>
+  <div class="pattern-name">地球のガーディアンズ</div>
+  <div class="pattern-desc">参考資料のローポリ立体感をベースに、自然素材（リネン・ウール・木・石）のテクスチャ感を意識。動植物モチーフのフードや肩掛けで各タイプの個性を出す。最もウェルビーイングの「自然・健康・持続可能性」に寄せたデザイン。</div>
+  <div class="pattern-tags"><span class="ptag">ローポリ×自然素材</span><span class="ptag">動植物フード</span><span class="ptag">サステナブル</span><span class="ptag">WBコンセプト直結</span></div>
+</div>
+<div class="samples">
+  <!-- Pioneer - Fox hood -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="kF1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#78B868"/><stop offset="100%" stop-color="#508840"/></linearGradient></defs>
+      <!-- Body -->
+      <rect x="60" y="115" width="80" height="92" rx="8" fill="url(#kF1)"/>
+      <!-- Backpack -->
+      <rect x="130" y="120" width="25" height="45" rx="6" fill="#8B6B4A"/>
+      <rect x="132" y="122" width="21" height="8" rx="3" fill="#A07B55"/>
+      <!-- Head -->
+      <circle cx="100" cy="70" r="38" fill="#FFE0BD"/>
+      <!-- Fox hood -->
+      <path d="M58,68 Q60,18 100,14 Q140,18 142,68 L142,78 Q100,85 58,78Z" fill="#D08030"/>
+      <!-- Fox ears -->
+      <polygon points="62,40 52,10 72,30" fill="#D08030"/>
+      <polygon points="138,40 148,10 128,30" fill="#D08030"/>
+      <polygon points="65,36 57,18 70,32" fill="#F0C090"/>
+      <polygon points="135,36 143,18 130,32" fill="#F0C090"/>
+      <!-- Fox nose detail on hood -->
+      <circle cx="100" cy="25" r="4" fill="#3A2A1A"/>
+      <!-- Face -->
+      <circle cx="88" cy="68" r="4" fill="#4A3728"/>
+      <circle cx="112" cy="68" r="4" fill="#4A3728"/>
+      <path d="M90,82 Q100,92 110,82" stroke="#4A3728" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <!-- Compass -->
+      <circle cx="48" cy="155" r="12" fill="#E8D5B0" stroke="#8B7355" stroke-width="2"/>
+      <polygon points="48,145 46.5,155 48,150 49.5,155" fill="#C0392B"/>
+      <!-- Legs -->
+      <rect x="72" y="207" width="22" height="36" rx="8" fill="#408030"/>
+      <rect x="106" y="207" width="22" height="36" rx="8" fill="#408030"/>
+      <ellipse cx="83" cy="243" rx="13" ry="6" fill="#306828"/>
+      <ellipse cx="117" cy="243" rx="13" ry="6" fill="#306828"/>
+    </svg>
+    <div class="sample-name">パイオニア（Pioneer）</div>
+    <div class="sample-sub">キツネフードの冒険者 — リュックとコンパス</div>
+  </div>
+  <!-- Nurturer - Rabbit hood -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="kF2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A0B8D8"/><stop offset="100%" stop-color="#7090B8"/></linearGradient></defs>
+      <!-- Dress -->
+      <path d="M60,115 Q55,170 52,215 Q100,222 148,215 Q145,170 140,115Z" fill="url(#kF2)"/>
+      <!-- Head -->
+      <circle cx="100" cy="70" r="38" fill="#FFE0BD"/>
+      <!-- Rabbit hood -->
+      <path d="M58,68 Q60,22 100,18 Q140,22 142,68 L142,80 Q100,88 58,80Z" fill="#E8D8C8"/>
+      <!-- Rabbit ears -->
+      <ellipse cx="75" cy="10" rx="12" ry="30" fill="#E8D8C8"/>
+      <ellipse cx="125" cy="10" rx="12" ry="30" fill="#E8D8C8"/>
+      <ellipse cx="75" cy="10" rx="7" ry="22" fill="#F0B8B8"/>
+      <ellipse cx="125" cy="10" rx="7" ry="22" fill="#F0B8B8"/>
+      <!-- Face -->
+      <ellipse cx="86" cy="68" rx="4.5" ry="4" fill="#4A3728"/>
+      <ellipse cx="114" cy="68" rx="4.5" ry="4" fill="#4A3728"/>
+      <path d="M90,82 Q100,89 110,82" stroke="#4A3728" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <!-- Watering can -->
+      <ellipse cx="150" cy="158" rx="14" ry="11" fill="#88B8A0"/>
+      <rect x="144" y="144" width="4" height="16" rx="1" fill="#68A080"/>
+      <path d="M158" y="150 L170,142" stroke="#68A080" stroke-width="3" stroke-linecap="round"/>
+      <!-- Flower growing -->
+      <circle cx="50" cy="195" r="6" fill="#FFB6C1"/>
+      <circle cx="50" cy="195" r="3" fill="#FFD700"/>
+      <line x1="50" y1="201" x2="50" y2="215" stroke="#5A8B4A" stroke-width="2"/>
+      <!-- Legs -->
+      <rect x="75" y="215" width="20" height="28" rx="7" fill="#5878A0"/>
+      <rect x="105" y="215" width="20" height="28" rx="7" fill="#5878A0"/>
+      <ellipse cx="85" cy="243" rx="13" ry="6" fill="#486888"/>
+      <ellipse cx="115" cy="243" rx="13" ry="6" fill="#486888"/>
+    </svg>
+    <div class="sample-name">育む人（Nurturer）</div>
+    <div class="sample-sub">ウサギフードの花育て — やさしさの象徴</div>
+  </div>
+  <!-- Seeker - Owl hood -->
+  <div class="sample">
+    <svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="kF3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D8B868"/><stop offset="100%" stop-color="#B89848"/></linearGradient></defs>
+      <!-- Robe -->
+      <path d="M58,115 L50,218 L150,218 L142,115Z" fill="url(#kF3)"/>
+      <!-- Head -->
+      <circle cx="100" cy="70" r="38" fill="#FFE0BD"/>
+      <!-- Owl hood -->
+      <path d="M56,68 Q58,20 100,16 Q142,20 144,68 L144,82 Q100,90 56,82Z" fill="#8B7040"/>
+      <!-- Owl ear tufts -->
+      <polygon points="68,35 58,8 78,28" fill="#8B7040"/>
+      <polygon points="132,35 142,8 122,28" fill="#8B7040"/>
+      <!-- Owl eyes on hood -->
+      <circle cx="82" cy="30" r="8" fill="#F5E8C0"/>
+      <circle cx="118" cy="30" r="8" fill="#F5E8C0"/>
+      <circle cx="82" cy="30" r="4" fill="#4A3A18"/>
+      <circle cx="118" cy="30" r="4" fill="#4A3A18"/>
+      <!-- Beak on hood -->
+      <polygon points="96,38 100,45 104,38" fill="#D8A030"/>
+      <!-- Face -->
+      <circle cx="86" cy="70" r="4" fill="#4A3728"/>
+      <circle cx="114" cy="70" r="4" fill="#4A3728"/>
+      <!-- Glasses -->
+      <circle cx="86" cy="70" r="9" fill="none" stroke="#8B6914" stroke-width="2"/>
+      <circle cx="114" cy="70" r="9" fill="none" stroke="#8B6914" stroke-width="2"/>
+      <line x1="95" y1="70" x2="105" y2="70" stroke="#8B6914" stroke-width="1.5"/>
+      <circle cx="100" cy="86" r="2" fill="#4A3728"/>
+      <!-- Book -->
+      <rect x="138" y="145" width="24" height="30" rx="2" fill="#6B4226"/>
+      <rect x="140" y="147" width="20" height="26" rx="1" fill="#F5E8D0"/>
+      <line x1="150" y1="147" x2="150" y2="173" stroke="#D8C8A8" stroke-width="1"/>
+      <!-- Legs -->
+      <rect x="74" y="218" width="20" height="28" rx="7" fill="#987838"/>
+      <rect x="106" y="218" width="20" height="28" rx="7" fill="#987838"/>
+      <rect x="72" y="242" width="24" height="10" rx="4" fill="#886828"/>
+      <rect x="104" y="242" width="24" height="10" rx="4" fill="#886828"/>
+    </svg>
+    <div class="sample-name">探求者（Seeker）</div>
+    <div class="sample-sub">フクロウフードの賢者 — 本と知恵の番人</div>
+  </div>
+</div>
+<div class="spec-row">
+  <div class="spec-item"><strong>頭身</strong>2.5〜3頭身</div>
+  <div class="spec-item"><strong>トーン</strong>ローポリ×自然素材の温かさ</div>
+  <div class="spec-item"><strong>衣装</strong>動物フード（キツネ・ウサギ・フクロウ等）</div>
+  <div class="spec-item"><strong>参考準拠度</strong>★★★★☆ 立体感は近い、モチーフが独自</div>
+</div>
+</div>
+
+</div>
+</body>
+</html>
